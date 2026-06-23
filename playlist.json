@@ -1,0 +1,52 @@
+{
+    "Estilos":{
+        "Rock" : {
+            "Artistas" : {
+                "Pearl Jam" :{
+                    "video" : "https://www.youtube.com/watch?v=qgaRVvAKoqQ&list=RDqgaRVvAKoqQ&start_radio=1",
+                    "sobre" : "pearl_jam.txt"
+                },
+                "Red Hot Chili Peppers" : {
+                    "video" : "https://www.youtube.com/watch?v=rn_YodiJO6k&list=RDrn_YodiJO6k&start_radio=1",
+                    "sobre" : "red_hot_chili_peppers.txt"
+                }
+            }
+        },
+        "Hip Hop" : {
+            "Artistas" : {
+                "Tupac" :{
+                    "video" : "https://www.youtube.com/watch?v=77nB_9uIcN4&list=RD77nB_9uIcN4&start_radio=1",
+                    "sobre" : "tupac.txt"
+                },
+                "Eminem" : {
+                    "video" : "https://www.youtube.com/watch?v=YVkUvmDQ3HY&list=RDYVkUvmDQ3HY&start_radio=1",
+                    "sobre" : "eminem.txt"
+                }
+            }
+        },
+        "Sertanejo" : {
+            "Artistas" : {
+                "Chitãozinho e Xororó" :{
+                    "video" : "https://www.youtube.com/watch?v=2ZjledPpTMU&list=RD2ZjledPpTMU&start_radio=1",
+                    "sobre" : "chitaozinho_e_xororo.txt"
+                },
+                "João Moreno e Mariano" : {
+                    "video" : "https://www.youtube.com/watch?v=0WpfvN2JYdU&list=RD0WpfvN2JYdU&start_radio=1",
+                    "sobre" : "joao_moreno_e_mariano.txt"
+                }
+            }
+        },
+        "Pagode" : {
+            "Artistas" : {
+                "Grupo menos é mais" :{
+                    "video" : "https://www.youtube.com/watch?v=eAIivxKZYZw&list=RDeAIivxKZYZw&start_radio=1",
+                    "sobre" : "grupo_menos_e_mais.txt"
+                },
+                "Grupo Revelação" : {
+                    "video" : "https://www.youtube.com/watch?v=_nNkhAvsnLU&list=RD_nNkhAvsnLU&start_radio=1",
+                    "sobre" : "grupo_revelacao.txt"
+                }
+            }
+        }
+    }
+}
